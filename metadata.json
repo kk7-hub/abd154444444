@@ -1,0 +1,8 @@
+{
+  "name": "IntelliFlow Productivity Hub",
+  "description": "An all-in-one productivity ecosystem featuring smart task management, habit tracking, strategic planning, and team collaboration with AI-driven insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
